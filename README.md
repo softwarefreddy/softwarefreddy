@@ -1,16 +1,27 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**softwarefreddy/softwarefreddy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Freddy Software
 
-Here are some ideas to get you started:
+**Local voice AI and livestream tools, built in British Columbia, Canada 🇨🇦**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Watch the demo](https://youtu.be/LoGeqq9NjHU) · [Support Freddy on Ko-fi](https://ko-fi.com/freddyai)
+
+</div>
+
+## Meet Freddy
+
+Imagine you’re halfway through a live show. Someone new joins the chat, the music is a little loud, and both your hands are busy. That’s the moment we’re building Freddy for.
+
+### 🎙️ Freddy AI
+
+A personal voice assistant you can run locally. Say “Hey Freddy” to ask a question or find a song in your music library. Local models let you choose what runs on your own hardware.
+
+### 🎚️ Freddy Stream Studio
+
+A Windows control desk for your livestream. Map a MIDI fader to your music, trigger sound effects from a pad and follow chat without leaving your dashboard. We’re also building voice controls and AI co-hosts for hands-free moments.
+
+## Follow development
+
+Both apps are in active development. The [project demo](https://youtu.be/LoGeqq9NjHU) gives you a look at the work so far. If you’d like to help fund development and hardware testing, [support Freddy on Ko-fi](https://ko-fi.com/freddyai).
+
+**What would you like to control by voice during a stream?** [Share a feature idea](https://github.com/softwarefreddy/softwarefreddy/issues/new) and tell us what software and hardware you use. Please leave out stream keys, account details and private logs.
