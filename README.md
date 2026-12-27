@@ -4,7 +4,7 @@
 
 **Local voice AI and livestream tools, built in British Columbia, Canada 🇨🇦**
 
-[Watch the demo](https://youtu.be/LoGeqq9NjHU) · [Support Freddy on Ko-fi](https://ko-fi.com/freddyai)
+[Watch the demo]([[https://youtu.be/LoGeqq9NjHU](https://youtu.be/7sa7YWJlYJs?si=T_XMHrMTfoGIOmSV)](https://youtu.be/7sa7YWJlYJs?si=T_XMHrMTfoGIOmSV)) · [Support Freddy on Ko-fi](https://ko-fi.com/freddyai)
 
 </div>
 
