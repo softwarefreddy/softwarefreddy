@@ -1,6 +1,8 @@
 
 <div align="center">
 
+[![Freddy Software](./Freddy-GitHub.jpg)](https://www.youtube.com/@FreddySoftware)
+
 # Freddy Software
 
 **Local voice AI and livestream tools, built in British Columbia, Canada 🇨🇦**
@@ -28,7 +30,7 @@ Local AI models give you greater control over your experience.
 
 ### 🎚️ Freddy Stream Studio
 
-A customizable Windows control desk designed for livestreamers and content creators.
+Bring chat, audio and sound effects into one dashboard on Windows or Linux.
 
 - MIDI controller integration
 - Customizable soundboards
@@ -38,7 +40,20 @@ A customizable Windows control desk designed for livestreamers and content creat
 - Voice-controlled automation
 - Audio-reactive visual effects
 
-Both applications are actively being developed.
+### 📦 Freddy Complete
+
+Want a voice assistant and a streaming dashboard on the same computer? Freddy Complete bundles both apps in one installer. If you only need one, choose the standalone edition above.
+
+## Installation and availability
+
+All three editions are in private preview. Testers can find the installers and SHA-256 checksums under **Releases** in their project repository.
+
+| Platform | How to install |
+| --- | --- |
+| Windows | Download the matching `.exe` file, verify its checksum and run the setup wizard. |
+| Debian, Ubuntu or Linux Mint (amd64) | Download the `.deb` package and verify its checksum. In the download folder, run `sudo apt install ./Freddy-AI.deb` for Freddy AI. For Studio or Complete, substitute `Freddy-Stream-Studio.deb` or `Freddy-Complete.deb`. |
+
+Check the project README for device requirements and first-run instructions. Some hardware integrations depend on the operating system.
 
 ---
 
@@ -48,7 +63,7 @@ Both applications are actively being developed.
 
 [![Watch Freddy Software on YouTube](https://img.youtube.com/vi/7sa7YWJlYJs/0.jpg)](https://www.youtube.com/watch?v=7sa7YWJlYJs)
 
-**Click the image above to watch the official video.**
+[Explore more demos on the Freddy Software channel](https://www.youtube.com/@FreddySoftware)
 
 </div>
 
