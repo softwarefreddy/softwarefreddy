@@ -6,7 +6,7 @@
 
 **Free voice AI and streaming tools from British Columbia, Canada.**
 
-[Download Freddy](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.5) · [Android downloads](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-android-preview.2) · [Watch a demo](https://www.youtube.com/watch?v=7sa7YWJlYJs) · [Support the project](https://ko-fi.com/freddyai)
+[Download Freddy](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.5) · [Android downloads](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-android-preview.3) · [Watch a demo](https://www.youtube.com/watch?v=7sa7YWJlYJs) · [Support the project](https://ko-fi.com/freddyai)
 
 </div>
 
@@ -48,12 +48,14 @@ I’m also working on bringing Freddy to your phone. There are two separate Andr
 
 | Edition | What it does | Download |
 | --- | --- | --- |
-| **Freddy AI Home** | Standalone, offline voice assistant. Includes local AI, speech recognition and voices. Say “Hey Freddy” or “Freddy” while the app is open. Song Studio Lite creates original instrumentals and spoken-word audio locally. No server required. | [Home Test APK (687 MiB)](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-android-preview.2/Freddy-AI-Android-Home-Test.apk) |
-| **Freddy AI Connect** | Connects to your own Freddy AI server and uses its desktop dashboard on your phone, including the server’s Song Studio features. | [Connect Test APK](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-android-preview.2/Freddy-AI-Android-Connect-Test.apk) |
+| **Freddy AI Home** | Standalone, offline voice assistant. Includes local AI, speech recognition and voices. Say “Hey Freddy” or “Freddy” while the app is open. Song Studio Lite creates original instrumentals and spoken-word audio locally. No server required. | [Full Home APK (687 MiB)](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-android-preview.3/Freddy-AI-Android-Home-Full-Test.apk) |
+| **Freddy AI Connect** | Connects to your own Freddy AI server and uses its desktop dashboard on your phone, including the server’s Song Studio features. | [Connect APK](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-android-preview.3/Freddy-AI-Android-Connect-Test.apk) |
+
+**Install the full Home APK above, even if you previously tried a smaller update.** Models are included and install automatically on first launch, so no separate files are needed. Preview 3 improves everyday chat and Song Studio commands, while Connect has improved server chat and mobile Song Studio shortcuts.
 
 Both are test builds for Android 9 and newer. Home requires an ARM64 phone; I recommend at least 4 GB RAM and 3 GB free storage. Microphone access is optional and must be granted. Home's local vocals are spoken, not singing. Real-phone compatibility and microphone testing are still underway.
 
-[Android release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-android-preview.2) · [Installation guide and troubleshooting](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-android-preview.2/README-Android.md) · [Android SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-android-preview.2/SHA256SUMS.txt)
+[Android release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-android-preview.3) · [Installation guide and troubleshooting](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-android-preview.3/README-Android.md) · [Android SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-android-preview.3/SHA256SUMS.txt)
 
 ## What's new (December 27, 2026)
 
