@@ -6,7 +6,7 @@
 
 **Free voice AI and streaming tools from British Columbia, Canada.**
 
-[Download Freddy](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.5) · [Watch a demo](https://www.youtube.com/watch?v=7sa7YWJlYJs) · [Support the project](https://ko-fi.com/freddyai)
+[Download Freddy](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.5) · [Android downloads](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-android-preview.2) · [Watch a demo](https://www.youtube.com/watch?v=7sa7YWJlYJs) · [Support the project](https://ko-fi.com/freddyai)
 
 </div>
 
@@ -30,7 +30,7 @@ If you want both apps, this installer saves you a second setup. You can choose e
 
 ## Downloads
 
-The latest files are hosted right here on GitHub. Pick Windows or Linux and download the app you want.
+The latest files are hosted right here on GitHub. Pick your operating system and download the app you want. Windows and Linux downloads are below, followed by the Android editions.
 
 | Application | Windows | Linux (amd64) |
 | --- | --- | --- |
@@ -41,6 +41,19 @@ The latest files are hosted right here on GitHub. Pick Windows or Linux and down
 **Already installed?** [Windows AI update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-AI-Windows-Update.zip) (manual updater; not a signed Update Centre ZIP) · [Windows Studio update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-Stream-Studio-Windows-Update.zip) (compatible Update Centre). Linux users can upgrade using the corresponding DEB.
 
 [Full release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.5) · [SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/SHA256SUMS.txt)
+
+## Freddy AI for Android (active testing)
+
+I’m also working on bringing Freddy to your phone. There are two separate Android apps, with familiar Freddy branding and clearly different names so you can choose the one that suits you.
+
+| Edition | What it does | Download |
+| --- | --- | --- |
+| **Freddy AI Home** | Standalone, offline voice assistant. Includes local AI, speech recognition and voices. Say “Hey Freddy” or “Freddy” while the app is open. Song Studio Lite creates original instrumentals and spoken-word audio locally. No server required. | [Home Test APK (687 MiB)](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-android-preview.2/Freddy-AI-Android-Home-Test.apk) |
+| **Freddy AI Connect** | Connects to your own Freddy AI server and uses its desktop dashboard on your phone, including the server’s Song Studio features. | [Connect Test APK](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-android-preview.2/Freddy-AI-Android-Connect-Test.apk) |
+
+Both are test builds for Android 9 and newer. Home requires an ARM64 phone; I recommend at least 4 GB RAM and 3 GB free storage. Microphone access is optional and must be granted. Home's local vocals are spoken, not singing. Real-phone compatibility and microphone testing are still underway.
+
+[Android release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-android-preview.2) · [Installation guide and troubleshooting](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-android-preview.2/README-Android.md) · [Android SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-android-preview.2/SHA256SUMS.txt)
 
 ## What's new (December 27, 2026)
 
