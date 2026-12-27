@@ -26,7 +26,7 @@ A customizable personal voice assistant designed to run locally on your own hard
 
 Say **"Hey Freddy"** to ask questions, find music, and interact with your AI assistant.
 
-Local AI models give you greater control over your experience.
+Local AI models give you greater control over your experience. Create custom co-hosts and select an installed voice for livestreaming; the app includes local model setup, hands-free voice options and configurable audio input/output.
 
 ### 🎚️ Freddy Stream Studio
 
@@ -36,40 +36,49 @@ Bring chat, audio and sound effects into one dashboard on Windows or Linux.
 - Customizable soundboards
 - Audio mixer controls
 - Interactive livestream chat
-- AI co-hosts
+- Pair with Freddy AI for customizable AI co-hosts
 - Voice-controlled automation
 - Audio-reactive visual effects
 
 ### 📦 Freddy Complete
 
-Want a voice assistant and a streaming dashboard on the same computer? Freddy Complete bundles both apps in one installer. If you only need one, choose the standalone edition above.
+Want a voice assistant and a streaming dashboard on the same computer? Freddy Complete bundles both apps in one installer. The installer lets you choose either app or both, repair installations and uninstall apps. If you only need one, choose the standalone edition.
 
 ## Installation and availability
 
 ### Latest downloads · 27 December 2026
 
-Windows Studio and Complete now include independent per-app volume and mute, editable groups, independent master gain, optional Follow Sonar sources, and local Backup & Restore. If using Sonar, start SteelSeries GG first and wait until it is ready.
+**[Download Freddy Software directly from GitHub](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.5)**
 
-| Download | Status |
-| --- | --- |
-| [Windows: Freddy Stream Studio](https://drive.google.com/file/d/1s4Lb3jO8PIBdf0KLb2MJbF8Ui2fVeLTx/view) | Current |
-| [Windows: Freddy AI + Stream Studio Complete](https://drive.google.com/file/d/1zhuhME3dpsWCD1hbXxQycyTus0PQ8ipQ/view) | Current |
-| [Windows: Stream Studio Update ZIP](https://drive.google.com/file/d/1q8QGtRL1eroMe7nBD10sa9awbKWmfAYb/view) | Existing installations |
-| [Linux: Stream Studio](https://drive.google.com/file/d/1WkrVZirLJ2qH2jp665-73QeWUyHeSJCE/view) | Current, unchanged |
-| [Linux: Stream Studio Backup & Restore](https://drive.google.com/file/d/1W2fiF5Ny_6vqYbzRr3D18Qm6JpaP6PFA/view) | **Testing Only** |
+All installers and updates are available as public GitHub release assets. Choose the right application and platform below. No Google Drive account required.
 
-[All public downloads and updates](https://drive.google.com/drive/folders/12HuQcIgYrTZGg1ZA9xmYxe3yYP82CAqy) · [Release notes and checksums](https://drive.google.com/drive/folders/1OuWcAblaP_sk4DF1Tp0mHhN-A29Ie8xf)
+| Application | Windows | Linux (amd64) |
+| --- | --- | --- |
+| **Freddy AI** | [Windows Installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-AI-Setup.exe) | [Linux DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-AI.deb) |
+| **Freddy Stream Studio** | [Windows Installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-Stream-Studio-Setup.exe) | [Linux DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-Stream-Studio.deb) |
+| **Complete Installer** | [Windows Installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-AI-Stream-Studio-Complete-Installer.exe) | [Linux DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-AI-Stream-Studio-Complete-Installer.deb) |
 
-Development repositories remain private. The Linux test is optional and does not replace the current Linux package. Native setup and audio compatibility across hardware are still being tested.
+**Already installed?** [Windows AI update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-AI-Windows-Update.zip) (manual updater; not a signed Update Centre ZIP) · [Windows Studio update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-Stream-Studio-Windows-Update.zip) (compatible Update Centre). Linux users can upgrade using the corresponding DEB.
+
+[Full release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.5) · [SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/SHA256SUMS.txt)
+
+### What's new
+
+- Create, edit and select your own Freddy AI co-hosts: custom image, display name, role, personality and existing installed voice.
+- Automatic portrait fitting and responsive OBS overlay layouts, with six built-in characters retained. Up to six active hosts.
+- Windows applications now display as **Freddy AI** and **Freddy Stream Studio**.
+- Complete Installer includes the latest Freddy AI; Windows Studio keeps its approved independent playback sliders, source grouping, optional Sonar integration and local Backup & Restore. Linux uses its stable native audio package; Sonar is Windows-only.
+
+The software is actively developed. Cloud checks covered startup, rollback and 192 avatar layout combinations. Native installer, microphone, playback and hardware compatibility testing is ongoing. Development repositories remain private; downloads are public.
 
 **Freddy is free to download.** If you find it useful, [support continued development on Ko-fi](https://ko-fi.com/freddyai). Contributions help fund hardware testing and future improvements; support is entirely optional.
 
 | Platform | How to install |
 | --- | --- |
 | Windows | Download the matching `.exe` file, verify its checksum and run the setup wizard. |
-| Debian, Ubuntu or Linux Mint (amd64) | Download the `.deb` package and verify its checksum. In the download folder, run `sudo apt install ./Freddy-AI.deb` for Freddy AI. For Studio or Complete, substitute `Freddy-Stream-Studio.deb` or `Freddy-Complete.deb`. |
+| Debian, Ubuntu or Linux Mint (amd64) | Download the `.deb` package and verify its checksum. In the download folder, run `sudo apt install ./Freddy-AI.deb` for Freddy AI. For Studio or Complete, substitute `Freddy-Stream-Studio.deb` or `Freddy-AI-Stream-Studio-Complete-Installer.deb`. |
 
-Check the project README for device requirements and first-run instructions. Some hardware integrations depend on the operating system.
+Close both applications before installing and keep the existing dedicated folders when upgrading on Windows. After installing the Linux Complete manager, open it and select AI, Studio or both; review the APT plan. Optional local models and voices may need downloads. On Windows, launch SteelSeries GG first if using Sonar; Linux uses native PulseAudio/PipeWire. If an installer is blocked, stop and report the message.
 
 ---
 
