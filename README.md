@@ -46,7 +46,23 @@ Want a voice assistant and a streaming dashboard on the same computer? Freddy Co
 
 ## Installation and availability
 
-All three editions are in private preview. Testers can find the installers and SHA-256 checksums under **Releases** in their project repository.
+### Latest downloads · 27 December 2026
+
+Windows Studio and Complete now include independent per-app volume and mute, editable groups, independent master gain, optional Follow Sonar sources, and local Backup & Restore. If using Sonar, start SteelSeries GG first and wait until it is ready.
+
+| Download | Status |
+| --- | --- |
+| [Windows: Freddy Stream Studio](https://drive.google.com/file/d/1s4Lb3jO8PIBdf0KLb2MJbF8Ui2fVeLTx/view) | Current |
+| [Windows: Freddy AI + Stream Studio Complete](https://drive.google.com/file/d/1zhuhME3dpsWCD1hbXxQycyTus0PQ8ipQ/view) | Current |
+| [Windows: Stream Studio Update ZIP](https://drive.google.com/file/d/1q8QGtRL1eroMe7nBD10sa9awbKWmfAYb/view) | Existing installations |
+| [Linux: Stream Studio](https://drive.google.com/file/d/1WkrVZirLJ2qH2jp665-73QeWUyHeSJCE/view) | Current, unchanged |
+| [Linux: Stream Studio Backup & Restore](https://drive.google.com/file/d/1W2fiF5Ny_6vqYbzRr3D18Qm6JpaP6PFA/view) | **Testing Only** |
+
+[All public downloads and updates](https://drive.google.com/drive/folders/12HuQcIgYrTZGg1ZA9xmYxe3yYP82CAqy) · [Release notes and checksums](https://drive.google.com/drive/folders/1OuWcAblaP_sk4DF1Tp0mHhN-A29Ie8xf)
+
+Development repositories remain private. The Linux test is optional and does not replace the current Linux package. Native setup and audio compatibility across hardware are still being tested.
+
+**Freddy is free to download.** If you find it useful, [support continued development on Ko-fi](https://ko-fi.com/freddyai). Contributions help fund hardware testing and future improvements; support is entirely optional.
 
 | Platform | How to install |
 | --- | --- |
