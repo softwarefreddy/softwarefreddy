@@ -45,6 +45,10 @@ See the [Freddy AI signing policy](https://github.com/softwarefreddy/Freddy-AI-S
 
 Do not disable Windows security protections to install or update Freddy. Windows audio driver signing is a separate project.
 
+### Windows signing-review builds (testing only)
+
+[Download Freddy AI, Freddy Stream Studio and the Complete test setup](https://github.com/softwarefreddy/softwarefreddy/releases/tag/windows-signing-review-1). These unsigned source-based setups compiled successfully on GitHub Actions; both exact source packages, build provenance and SHA-256 checksums are included. Independent prerequisites and native Windows/audio hardware testing are still required. They are not replacements for the existing installers, and the project is not yet approved for SignPath signing.
+
 ## Downloads
 
 The latest files are hosted right here on GitHub. Pick your operating system and download the app you want. Windows and Linux downloads are below, followed by the Android editions.
