@@ -1,0 +1,145 @@
+name: Windows signing review (unsigned test builds)
+on:
+  push:
+    branches: [windows-signing-review]
+    paths: ['.github/workflows/windows-signing-review.yml']
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-2022
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.10'
+          architecture: x64
+      - name: Verify exact reviewed archives and build Windows setup files
+        shell: pwsh
+        run: |
+          $ErrorActionPreference='Stop'
+          $nsis=Join-Path ${env:ProgramFiles(x86)} 'NSIS\makensis.exe'
+          if (!(Test-Path $nsis) -or ((& $nsis /VERSION).Trim() -ne 'v3.10')) { throw 'Official NSIS 3.10 required' }
+          $ai='Freddy-AI-Minimal-Source-Candidate.zip'
+          $studio='Freddy-Stream-Studio-Source-Only-UTF8-Fix.zip'
+          if ((Get-FileHash $ai -Algorithm SHA256).Hash.ToLowerInvariant() -ne 'ff2b5b621e08eb25e57d502035fc7532b3711262a30666622087fb9101fbb4bb') { throw 'AI source hash mismatch' }
+          if ((Get-FileHash $studio -Algorithm SHA256).Hash.ToLowerInvariant() -ne '026a3f0e5ac00451518aae0b57d4e45664a75a35a5ebec949479d8a063cf3ea3') { throw 'Studio source hash mismatch' }
+          Expand-Archive -LiteralPath $ai -DestinationPath ai
+          Expand-Archive -LiteralPath $studio -DestinationPath studio
+          New-Item -ItemType Directory out | Out-Null
+          Copy-Item $ai,$studio out
+          Push-Location ai
+          foreach ($line in Get-Content SOURCE-SHA256SUMS.txt) {
+            if ($line -notmatch '^([a-f0-9]{64})  (.+)$') { throw 'Invalid AI manifest' }
+            $expected=$Matches[1]; $relative=$Matches[2]
+            if ((Get-FileHash -LiteralPath $relative -Algorithm SHA256).Hash.ToLowerInvariant() -ne $expected) { throw 'AI manifest mismatch' }
+          }
+          & .\build.ps1 -Python (Get-Command python.exe).Source -MakeNsis $nsis
+          if ($LASTEXITCODE -ne 0) { throw 'AI compile failed' }
+          Copy-Item 'dist/Freddy AI Minimal Source Candidate.exe' '../out/Freddy-AI-Testing-Only.exe'
+          Copy-Item 'PREREQUISITES.md' '../out/AI-PREREQUISITES.md'
+          Pop-Location
+          Push-Location studio
+          python -B -X utf8 -m unittest discover -s tests -v
+          if ($LASTEXITCODE -ne 0) { throw 'Studio tests failed' }
+          Push-Location packaging
+          & $nsis /V3 source-kit.nsi
+          if ($LASTEXITCODE -ne 0) { throw 'Studio compile failed' }
+          Copy-Item 'Freddy-Stream-Studio-Source-Only-Kit.exe' '../../out/Freddy-Stream-Studio-Testing-Only.exe'
+          Pop-Location
+          Copy-Item START-HERE.txt '../out/STUDIO-START-HERE.txt'
+          Pop-Location
+          Push-Location out
+          @'
+          Unicode true
+          Name "Freddy AI + Stream Studio Complete - Testing Only"
+          OutFile "Freddy-AI-Stream-Studio-Complete-Testing-Only.exe"
+          RequestExecutionLevel user
+          SetCompressor /SOLID lzma
+          !include "MUI2.nsh"
+          !define MUI_WELCOMEPAGE_TEXT "Unsigned development setup. Installs AI source and extracts Studio source kit only. External prerequisites and explicit setup are required. Keep your existing installations intact. No drivers or runtime dependencies bundled."
+          !insertmacro MUI_PAGE_WELCOME
+          !insertmacro MUI_PAGE_COMPONENTS
+          !insertmacro MUI_PAGE_INSTFILES
+          !insertmacro MUI_LANGUAGE "English"
+          Function .onInit
+            IfSilent 0 interactive
+            SetErrorLevel 2
+            Abort
+            interactive:
+            InitPluginsDir
+          FunctionEnd
+          Section "Freddy AI source setup"
+            SetOutPath "$PLUGINSDIR"
+            File "Freddy-AI-Testing-Only.exe"
+            ClearErrors
+            ExecWait '"$PLUGINSDIR\Freddy-AI-Testing-Only.exe"' $0
+            IfErrors failed
+            StrCmp $0 0 done
+            failed:
+            MessageBox MB_ICONSTOP "AI source setup did not complete. See the component installer."
+            SetErrorLevel 2
+            Abort
+            done:
+          SectionEnd
+          Section "Freddy Stream Studio source kit"
+            SetOutPath "$PLUGINSDIR"
+            File "Freddy-Stream-Studio-Testing-Only.exe"
+            ClearErrors
+            ExecWait '"$PLUGINSDIR\Freddy-Stream-Studio-Testing-Only.exe"' $0
+            IfErrors failed
+            StrCmp $0 0 done
+            failed:
+            MessageBox MB_ICONSTOP "Studio source kit setup did not complete. See the component installer."
+            SetErrorLevel 2
+            Abort
+            done:
+          SectionEnd
+          '@ | Set-Content -Encoding utf8NoBOM complete-review.nsi
+          & $nsis /V3 complete-review.nsi
+          if ($LASTEXITCODE -ne 0) { throw 'Combined kit compile failed' }
+          foreach ($file in Get-ChildItem -File *.exe) {
+            if ((Get-AuthenticodeSignature -LiteralPath $file.FullName).Status -ne 'NotSigned') { throw 'Unexpected candidate signature state' }
+          }
+          @'
+          # Freddy Windows signing review - Testing Only
+          These are source-built unsigned candidates, not feature-equivalent standalone releases.
+          AI installs project source; Studio EXE extracts an installer kit. The Complete EXE presents both options.
+          Follow AI-PREREQUISITES.md and STUDIO-START-HERE.txt to provision independent official dependencies.
+          No native third-party runtime, wheel, custom driver or model is bundled. Do not disable Windows protections.
+          Existing deployments and public downloads are unchanged. Use an isolated Windows test environment.
+          Real microphone, MIDI, Sonar, playback and end-user installation tests remain pending.
+          SignPath approval has not been obtained. This release is for review and testing only.
+          '@ | Set-Content -Encoding utf8NoBOM README-Testing-Only.md
+          @("Source commit: $env:GITHUB_SHA", "Run: $env:GITHUB_SERVER_URL/$env:GITHUB_REPOSITORY/actions/runs/$env:GITHUB_RUN_ID", "NSIS: $(& $nsis /VERSION)") | Set-Content -Encoding utf8NoBOM BUILD-PROVENANCE.txt
+          Get-ChildItem -File | Sort-Object Name | ForEach-Object { '{0}  {1}' -f (Get-FileHash -LiteralPath $_.FullName -Algorithm SHA256).Hash.ToLowerInvariant(),$_.Name } | Set-Content -Encoding utf8NoBOM SHA256SUMS.txt
+          Pop-Location
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: windows-signing-review
+          path: out/*
+          if-no-files-found: error
+          retention-days: 7
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: windows-signing-review
+          path: out
+      - name: Publish new testing-only prerelease without replacing prior files
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd out
+          sha256sum --check SHA256SUMS.txt
+          gh release create windows-signing-review-1 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false --title 'Freddy Windows - Signing Review (Testing Only)' --notes-file README-Testing-Only.md ./*
