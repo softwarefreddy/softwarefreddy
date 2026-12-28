@@ -6,7 +6,7 @@
 
 **Free voice AI and streaming tools from British Columbia, Canada.**
 
-[Download Freddy](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.5) · [Android downloads](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-android-preview.3) · [Watch a demo](https://www.youtube.com/watch?v=7sa7YWJlYJs) · [Support the project](https://ko-fi.com/freddyai)
+[Download Freddy](#downloads) · [Android downloads](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-android-preview.3) · [Watch a demo](https://www.youtube.com/watch?v=7sa7YWJlYJs) · [Support the project](https://ko-fi.com/freddyai)
 
 </div>
 
@@ -22,7 +22,7 @@ Freddy is a personal voice assistant that runs local AI models on your computer.
 
 ### Freddy Stream Studio
 
-This one's for streamers who want easier control of their audio and sound effects. It has a six-channel mixer, a soundboard, MIDI controller support, visual effects that react to audio and livestream chat tools. Connect Freddy AI if you want to bring a voice co-host into your stream.
+This one's for streamers who want easier control of their audio and sound effects. It has a six-channel mixer, a soundboard, MIDI controller support, visual effects that react to audio and livestream chat tools. Connect Freddy AI if you want to bring a voice co-host into your stream. The new Resource Monitor shows live Studio and system CPU/RAM, install-drive usage, and NVIDIA GPU/VRAM where available. Animated gauges and local-only graphs make it easier to monitor performance while streaming.
 
 ### Freddy AI + Stream Studio Complete
 
@@ -56,12 +56,12 @@ The latest files are hosted right here on GitHub. Pick your operating system and
 | Application | Windows | Linux (amd64) |
 | --- | --- | --- |
 | **Freddy AI** | [Windows Installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-AI-Setup.exe) | [Linux DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-AI.deb) |
-| **Freddy Stream Studio** | [Windows Installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-Stream-Studio-Setup.exe) | [Linux DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-Stream-Studio.deb) |
-| **Complete Installer** | [Windows Installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-AI-Stream-Studio-Complete-Installer.exe) | [Linux DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-AI-Stream-Studio-Complete-Installer.deb) |
+| **Freddy Stream Studio** | [Windows Installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/Freddy-Stream-Studio-Setup.exe) | [Linux DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/Freddy-Stream-Studio.deb) |
+| **Complete Installer** | [Windows Installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/Freddy-AI-Stream-Studio-Complete-Installer.exe) | [Linux DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/Freddy-AI-Stream-Studio-Complete-Installer.deb) |
 
-**Already installed?** [Windows AI update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-AI-Windows-Update.zip) (manual updater; not a signed Update Centre ZIP) · [Windows Studio update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-Stream-Studio-Windows-Update.zip) (compatible Update Centre). Linux users can upgrade using the corresponding DEB.
+**Already installed?** [Windows AI update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-AI-Windows-Update.zip) (manual updater; not a signed Update Centre ZIP) · [Windows Studio update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/Freddy-Stream-Studio-Windows-Update.zip) (compatible Update Centre). Linux users can upgrade using the corresponding DEB.
 
-[Full release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.5) · [SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/SHA256SUMS.txt)
+[Resource Monitor release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.6) · [Studio & Complete SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/SHA256SUMS.txt) · [Freddy AI SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/SHA256SUMS.txt)
 
 ## Freddy AI for Android (active testing)
 
@@ -78,7 +78,14 @@ Both are test builds for Android 9 and newer. Home requires an ARM64 phone; I re
 
 [Android release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-android-preview.3) · [Installation guide and troubleshooting](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-android-preview.3/README-Android-Current.md) · [Android SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-android-preview.3/SHA256SUMS-Current.txt)
 
-## What's new (December 27, 2026)
+## What's new (December 28, 2026)
+
+- New Resource Monitor for Windows and Linux with animated gauges, measured history and optional pause.
+- Multi-select backup deletion with explicit confirmation; restore exactly one backup.
+- Updated Studio and Complete installers on both platforms. Freddy AI retains its current custom co-host features.
+- [Watch the Resource Monitor showcase](https://youtu.be/_PB37xPR0_8).
+
+Earlier additions retained:
 
 - You can now create and edit your own Freddy AI co-hosts. The six original characters are still there.
 - Portraits scale to fit the preview and OBS overlay, rather than cutting off faces. Up to six hosts can appear at once.
