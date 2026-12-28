@@ -28,6 +28,23 @@ This one's for streamers who want easier control of their audio and sound effect
 
 If you want both apps, this installer saves you a second setup. You can choose either app or both and use its repair or uninstall options when needed.
 
+## Open-source development
+
+The reviewed Freddy source is available for inspection and contribution:
+
+- [Freddy AI source](https://github.com/softwarefreddy/Freddy-AI-Source)
+- [Freddy Stream Studio source](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source)
+
+Freddy-owned code in these review repositories is MIT-licensed. Third-party assets and dependencies retain their own licence terms. Both Windows source review builds compiled on GitHub Actions. They are not identical to older installer releases; native Windows installation and audio hardware testing, binary redistribution review and release testing remain in progress.
+
+### Code signing policy (in preparation)
+
+Windows installer downloads are currently unsigned, and Freddy has not received SignPath Foundation approval. The project maintainer will review changes and approve each future signing request. Contributors' changes must be reviewed before release. The exact source commit and verified build provenance will identify signed releases. Third-party software and drivers must retain their own publisher and licence requirements. Signatures and SHA-256 checksums will be checked before publishing approved signed installers.
+
+See the [Freddy AI signing policy](https://github.com/softwarefreddy/Freddy-AI-Source/blob/main/SIGNING.md), [Studio signing policy](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/SIGNING.md), [AI privacy notice](https://github.com/softwarefreddy/Freddy-AI-Source/blob/main/PRIVACY.md) and [Studio privacy notice](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/PRIVACY.md).
+
+Do not disable Windows security protections to install or update Freddy. Windows audio driver signing is a separate project.
+
 ## Downloads
 
 The latest files are hosted right here on GitHub. Pick your operating system and download the app you want. Windows and Linux downloads are below, followed by the Android editions.
