@@ -27,6 +27,12 @@ I started building Freddy because I wanted more control over the tools I use eve
 
 [Freddy Stream Studio for Stream Deck](https://github.com/softwarefreddy/Freddy-Stream-Studio-Stream-Deck) is the dedicated project for a free, local-first Stream Deck buttons and dials integration. A CLI-packaged plugin preview, source and 14 device layout recipes are available. Native hardware tests and public availability of the required Studio bridge are pending.
 
+[Testing release](https://github.com/softwarefreddy/Freddy-Stream-Studio-Stream-Deck/releases/tag/streamdeck-testing-1) · [Plugin installer](https://github.com/softwarefreddy/Freddy-Stream-Studio-Stream-Deck/releases/download/streamdeck-testing-1/Freddy-Stream-Studio-Stream-Deck-Testing.streamDeckPlugin) · [Layout & graphics ZIP](https://github.com/softwarefreddy/Freddy-Stream-Studio-Stream-Deck/releases/download/streamdeck-testing-1/Freddy-Stream-Deck-Layouts-Testing.zip) · [Individual device recipes](https://github.com/softwarefreddy/Freddy-Stream-Studio-Stream-Deck/tree/main/profiles) · [Source ZIP](https://github.com/softwarefreddy/Freddy-Stream-Studio-Stream-Deck/releases/download/streamdeck-testing-1/Freddy-Stream-Deck-Source-Testing.zip) · [Checksums](https://github.com/softwarefreddy/Freddy-Stream-Studio-Stream-Deck/releases/download/streamdeck-testing-1/SHA256SUMS.txt)
+
+[![Stream Deck Plus illustrated layout](https://github.com/softwarefreddy/Freddy-Stream-Studio-Stream-Deck/raw/refs/heads/main/Stream-Deck-Plus-Layout.png)](https://github.com/softwarefreddy/Freddy-Stream-Studio-Stream-Deck/tree/main/profiles)
+
+*Illustrated device layout, not physical hardware verification. These are configuration recipes, not native exported profiles.*
+
 ## Downloads
 
 These are the latest **public preview** downloads. Choose your operating system and product below. Private development and hardware-test packages are not listed as stable releases.
