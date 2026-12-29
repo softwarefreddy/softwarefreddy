@@ -33,6 +33,12 @@ I started building Freddy because I wanted more control over the tools I use eve
 
 *Illustrated device layout, not physical hardware verification. These are configuration recipes, not native exported profiles.*
 
+[Watch the Stream Deck setup tutorial (1080p)](https://github.com/softwarefreddy/Freddy-Stream-Studio-Stream-Deck/releases/download/streamdeck-testing-1/Freddy-Stream-Deck-Tutorial-1080p.mp4). It illustrates the integration; physical hardware testing is pending.
+
+**[Freddy Stream Studio Remote for Android](https://github.com/softwarefreddy/Freddy-Stream-Studio-Remote)** — Local Wi-Fi mixer control, responsive portrait and landscape layouts, device discovery and verified pairing. This is a separate Android companion, not Freddy AI Home or Connect. The APK is an active test release and requires the matching AURA Control Hub desktop test build; the older public Studio installers are not compatible.
+
+[Android testing APK](https://github.com/softwarefreddy/Freddy-Stream-Studio-Remote/releases/download/remote-testing-1/Freddy-Stream-Studio-Remote-Testing.apk) · [Full setup guide & graphics](https://github.com/softwarefreddy/Freddy-Stream-Studio-Remote#readme) · [Test report](https://github.com/softwarefreddy/Freddy-Stream-Studio-Remote/blob/main/TEST-REPORT.md)
+
 ## Downloads
 
 These are the latest **public preview** downloads. Choose your operating system and product below. Private development and hardware-test packages are not listed as stable releases.
