@@ -12,6 +12,8 @@
 
 The Complete Installer is for anyone who wants Freddy AI and Freddy Stream Studio together without setting up each app separately. Choose the apps you want: either one, or both. The installer also offers repair or uninstall options when needed.
 
+![Illustrated two-program Complete Installer workflow](freddy-complete-overview.svg)
+
 ## What's included
 
 | Application | Description |

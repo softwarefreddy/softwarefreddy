@@ -10,6 +10,8 @@
 
 </div>
 
+![Freddy AI, Stream Studio, Complete and Android product overview](freddy-product-overview.svg)
+
 ## Choose your Freddy
 
 I started building Freddy because I wanted more control over the tools I use every day. I wanted a voice assistant that could run on my own computer, and a mixer that made streaming less complicated. Both are free to download, and you can use either on its own or connect them together.
@@ -23,7 +25,7 @@ I started building Freddy because I wanted more control over the tools I use eve
 
 ### Extensions in active testing
 
-[Freddy Stream Studio for Stream Deck](https://github.com/softwarefreddy/Freddy-Stream-Studio-Stream-Deck) is the dedicated project for a free, local-first Stream Deck buttons and dials integration. It's still under active development and testing; physical device compatibility and an installer are not yet confirmed here.
+[Freddy Stream Studio for Stream Deck](https://github.com/softwarefreddy/Freddy-Stream-Studio-Stream-Deck) is the dedicated project for a free, local-first Stream Deck buttons and dials integration. A CLI-packaged plugin preview, source and 14 device layout recipes are available. Native hardware tests and public availability of the required Studio bridge are pending.
 
 ## Downloads
 
