@@ -4,54 +4,30 @@
 
 # Freddy Software
 
-**Free voice AI and streaming tools from British Columbia, Canada.**
+**A local-first voice assistant and a smarter streaming workspace, built in British Columbia, Canada.**
 
-[Download Freddy](#downloads) · [Android downloads](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-android-preview.3) · [Watch a demo](https://www.youtube.com/watch?v=7sa7YWJlYJs) · [Support the project](https://ko-fi.com/freddyai)
+[Website](https://freddysoftware.com/) · [Download Freddy](#downloads) · [Android downloads](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-android-preview.3) · [Watch a demo](https://www.youtube.com/watch?v=7sa7YWJlYJs) · [Support the project](https://ko-fi.com/freddyai)
 
 </div>
 
-## A bit about Freddy
+## Choose your Freddy
 
-Hi! I'm building Freddy here in BC. I wanted a voice assistant that could run on my own computer, along with an easier way to manage sound and other things while I'm streaming. I figured other people might want the same, so I'm making the apps available for free.
+I started building Freddy because I wanted more control over the tools I use every day. I wanted a voice assistant that could run on my own computer, and a mixer that made streaming less complicated. Both are free to download, and you can use either on its own or connect them together.
 
-There are two separate programs. They work on their own, or you can connect them and use them together.
+| Product | What it does | Learn more |
+| --- | --- | --- |
+| **Freddy AI** | Local AI chat, voice commands and custom livestream co-hosts. Choose an installed voice and customise a co-host's name, personality and portrait. | [Freddy AI product & source](https://github.com/softwarefreddy/Freddy-AI-Source) |
+| **Freddy Stream Studio** | Six-channel mixer, individual app levels, soundboard, MIDI, reactive visuals and live system resource monitoring. | [Freddy Stream Studio product & source](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source) |
+| **Freddy AI + Stream Studio Complete** | One installer for both desktop apps, with the ability to install either or both, repair or uninstall. | [Complete installer guide](COMPLETE.md) |
+| **Freddy AI Home & Connect** | Standalone Android voice assistant or a companion for your own Freddy AI server. Both are actively being tested. | [Android editions](#freddy-ai-for-android-active-testing) |
 
-### Freddy AI
+### Extensions in active testing
 
-Freddy is a personal voice assistant that runs local AI models on your computer. Ask a question, use voice commands, look for music or set up a co-host for your livestream. You can pick an installed voice and create your own co-host with a name, personality and picture.
-
-### Freddy Stream Studio
-
-This one's for streamers who want easier control of their audio and sound effects. It has a six-channel mixer, a soundboard, MIDI controller support, visual effects that react to audio and livestream chat tools. Connect Freddy AI if you want to bring a voice co-host into your stream. The new Resource Monitor shows live Studio and system CPU/RAM, install-drive usage, and NVIDIA GPU/VRAM where available. Animated gauges and local-only graphs make it easier to monitor performance while streaming.
-
-### Freddy AI + Stream Studio Complete
-
-If you want both apps, this installer saves you a second setup. You can choose either app or both and use its repair or uninstall options when needed.
-
-## Open-source development
-
-The reviewed Freddy source is available for inspection and contribution:
-
-- [Freddy AI source](https://github.com/softwarefreddy/Freddy-AI-Source)
-- [Freddy Stream Studio source](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source)
-
-Freddy-owned code in these review repositories is MIT-licensed. Third-party assets and dependencies retain their own licence terms. Both Windows source review builds compiled on GitHub Actions. They are not identical to older installer releases; native Windows installation and audio hardware testing, binary redistribution review and release testing remain in progress.
-
-### Code signing policy (in preparation)
-
-Windows installer downloads are currently unsigned, and Freddy has not received SignPath Foundation approval. The project maintainer will review changes and approve each future signing request. Contributors' changes must be reviewed before release. The exact source commit and verified build provenance will identify signed releases. Third-party software and drivers must retain their own publisher and licence requirements. Signatures and SHA-256 checksums will be checked before publishing approved signed installers.
-
-See the [Freddy AI signing policy](https://github.com/softwarefreddy/Freddy-AI-Source/blob/main/SIGNING.md), [Studio signing policy](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/SIGNING.md), [AI privacy notice](https://github.com/softwarefreddy/Freddy-AI-Source/blob/main/PRIVACY.md) and [Studio privacy notice](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/PRIVACY.md).
-
-Do not disable Windows security protections to install or update Freddy. Windows audio driver signing is a separate project.
-
-### Windows signing-review builds (testing only)
-
-[Download Freddy AI, Freddy Stream Studio and the Complete test setup](https://github.com/softwarefreddy/softwarefreddy/releases/tag/windows-signing-review-1). These unsigned source-based setups compiled successfully on GitHub Actions; both exact source packages, build provenance and SHA-256 checksums are included. Independent prerequisites and native Windows/audio hardware testing are still required. They are not replacements for the existing installers, and the project is not yet approved for SignPath signing.
+[Freddy Stream Studio for Stream Deck](https://github.com/softwarefreddy/Freddy-Stream-Studio-Stream-Deck) is the dedicated project for a free, local-first Stream Deck buttons and dials integration. It's still under active development and testing; physical device compatibility and an installer are not yet confirmed here.
 
 ## Downloads
 
-The latest files are hosted right here on GitHub. Pick your operating system and download the app you want. Windows and Linux downloads are below, followed by the Android editions.
+These are the latest **public preview** downloads. Choose your operating system and product below. Private development and hardware-test packages are not listed as stable releases.
 
 | Application | Windows | Linux (amd64) |
 | --- | --- | --- |
@@ -74,7 +50,7 @@ I’m also working on bringing Freddy to your phone. There are two separate Andr
 
 **Install the full Home APK above, even if you previously tried a smaller update.** Models are included and install automatically on first launch, so no separate files are needed. Home 1.4 now includes a Clear chat button so you can start a fresh conversation without deleting your models, voices, saved songs or settings. It retains the improved everyday chat and Song Studio commands. Connect has improved server chat and mobile Song Studio shortcuts.
 
-Both are test builds for Android 9 and newer. Home requires an ARM64 phone; I recommend at least 4 GB RAM and 3 GB free storage. Microphone access is optional and must be granted. Home's local vocals are spoken, not singing. Real-phone compatibility and microphone testing are still underway.
+Both are test builds for Android 9 and newer. Connect requires a reachable Freddy server with valid, normally trusted HTTPS; never bypass TLS certificate warnings. Home requires an ARM64 phone; I recommend at least 4 GB RAM and 3 GB free storage. Microphone access is optional and must be granted. Home's local vocals are spoken, not singing. Real-phone compatibility and microphone testing are still underway.
 
 [Android release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-android-preview.3) · [Installation guide and troubleshooting](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-android-preview.3/README-Android-Current.md) · [Android SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-android-preview.3/SHA256SUMS-Current.txt)
 
@@ -112,10 +88,31 @@ Substitute the Studio or Complete filename if needed. Open the Complete Installe
 
 [More videos and updates on YouTube](https://www.youtube.com/@FreddySoftware)
 
+## Open-source development
+
+The reviewed Freddy source is available for inspection and contribution:
+
+- [Freddy AI source](https://github.com/softwarefreddy/Freddy-AI-Source)
+- [Freddy Stream Studio source](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source)
+
+Freddy-owned code in these review repositories is MIT-licensed. Third-party assets and dependencies retain their own licence terms. Windows signing-review candidates have compiled on GitHub Actions. They are not identical to older installer releases; the exact reviewed source commit must be rebuilt for any future signing request, and native Windows installation and audio hardware testing, binary redistribution review and release testing remain in progress.
+
+### Code signing policy (in preparation)
+
+Windows installer downloads are currently unsigned, and Freddy has not received SignPath Foundation approval. The project maintainer will review changes and approve each future signing request. Contributors' changes must be reviewed before release. The exact source commit and verified build provenance will identify signed releases. Third-party software and drivers must retain their own publisher and licence requirements. Signatures and SHA-256 checksums will be checked before publishing approved signed installers.
+
+See the [Freddy AI signing policy](https://github.com/softwarefreddy/Freddy-AI-Source/blob/main/SIGNING.md), [Studio signing policy](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/SIGNING.md), [AI privacy notice](https://github.com/softwarefreddy/Freddy-AI-Source/blob/main/PRIVACY.md) and [Studio privacy notice](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/PRIVACY.md).
+
+Do not disable Windows security protections to install or update Freddy. Windows audio driver signing is a separate project.
+
+### Windows signing-review builds (testing only)
+
+[Download Freddy AI, Freddy Stream Studio and the Complete test setup](https://github.com/softwarefreddy/softwarefreddy/releases/tag/windows-signing-review-1). These unsigned source-based setups compiled successfully on GitHub Actions; both exact source packages, build provenance and SHA-256 checksums are included. Independent prerequisites and native Windows/audio hardware testing are still required. They are not replacements for the existing installers, and the project is not yet approved for SignPath signing.
+
 ## Help me make Freddy better
 
 If you try Freddy and find a bug, please [open an issue](https://github.com/softwarefreddy/softwarefreddy/issues/new) with your operating system and what happened. Please leave out passwords, stream keys and private logs. Suggestions are welcome, too.
 
 Freddy is free to download. If you enjoy using it and want to help with testing hardware or development, there's a [Ko-fi page](https://ko-fi.com/freddyai). Donations aren't required. Just trying it out and letting me know what you think helps a lot.
 
-Thanks for checking out my project!
+Thanks for checking out Freddy. If it helps your workflow, a star on GitHub or a bit of feedback is always appreciated.
