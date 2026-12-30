@@ -39,6 +39,15 @@ I started building Freddy because I wanted more control over the tools I use eve
 
 [Android testing APK](https://github.com/softwarefreddy/Freddy-Stream-Studio-Remote/releases/download/remote-testing-1/Freddy-Stream-Studio-Remote-Testing.apk) · [Full setup guide & graphics](https://github.com/softwarefreddy/Freddy-Stream-Studio-Remote#readme) · [Test report](https://github.com/softwarefreddy/Freddy-Stream-Studio-Remote/blob/main/TEST-REPORT.md)
 
+## Configuration & Setup Guides
+
+- **Windows:** [Freddy Stream Studio configuration and setup guide](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/docs/Freddy-Stream-Studio-Windows-Setup-Guide.md). The latest approved Windows release includes Recommended Setups under Settings → Profiles, with exact device scanning, preview and route-only backup.
+- **Linux:** [Freddy Stream Studio illustrated configuration guide (13 screenshots)](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/docs/linux/LINUX-SETUP.md). Learn native PulseAudio/PipeWire setup, routing, microphone, profiles, soundboard and updates. Images show the actual official Linux program in a test desktop without attached physical audio hardware. Linux packages are unchanged in this Windows maintenance release.
+
+![Actual Freddy Stream Studio Linux mixer](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/docs/linux/screenshots/linux-mixer-controls.png?raw=true)
+
+[Latest official Recommended Setups release](https://github.com/softwarefreddy/softwarefreddy/releases/latest) · [Previous Audio Interface release for rollback](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.1)
+
 ## Downloads
 
 [Windows audio routing setup (VB-Audio, Voicemod, NVIDIA Broadcast, OBS and TikTok)](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/Windows-Audio-Setup.md) · [Ion Blue visual preset](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/Freddy-Ion-Blue-Visual-Preset.json) · [Linux mixer screenshot (actual application, UI test environment)](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/Freddy-Stream-Studio-Linux-Compact-Mixer.png)
