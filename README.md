@@ -6,7 +6,7 @@
 
 **A local-first voice assistant and a smarter streaming workspace, built in British Columbia, Canada.**
 
-[Website](https://freddysoftware.com/) · [Download Freddy](#downloads) · [Setup guides & screenshots](#configuration--setup-guides) · [Full screenshot gallery](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/docs/SCREENSHOT-GALLERY.md) · [Android downloads](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-android-preview.3) · [Watch a demo](https://www.youtube.com/watch?v=7sa7YWJlYJs) · [Support the project](https://ko-fi.com/freddyai)
+[Website](https://freddysoftware.com/) · [Download Freddy](#downloads) · [Setup guides & screenshots](#configuration--setup-guides) · [Full screenshot gallery](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/docs/SCREENSHOT-GALLERY.md) · [Android downloads](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-android-preview.3) · [Watch a demo](https://www.youtube.com/watch?v=7sa7YWJlYJs) · [Facebook](https://www.facebook.com/profile.php?id=61597886327251) · [Support the project](https://ko-fi.com/freddyai)
 
 </div>
 
@@ -14,12 +14,18 @@
 
 ## Configuration & Setup Guides
 
-**[Explore the full program-in-action gallery — 14 actual screenshots](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/docs/SCREENSHOT-GALLERY.md)**. Jump directly to mixer, routing, microphones, soundboard, profiles, resources and more.
+**[Explore the full program-in-action gallery — 21 actual screenshots](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/docs/SCREENSHOT-GALLERY.md)**. Jump directly to mixer, routing, microphones, soundboard, profiles, resources and more.
 
 - **Windows:** [Freddy Stream Studio configuration and setup guide](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/docs/Freddy-Stream-Studio-Windows-Setup-Guide.md). The latest approved Windows release includes Recommended Setups under Settings → Profiles, with exact device scanning, preview and route-only backup.
 - **Linux:** [Freddy Stream Studio illustrated configuration guide (13 screenshots)](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/docs/linux/LINUX-SETUP.md). Learn native PulseAudio/PipeWire setup, routing, microphone, profiles, soundboard and updates. Images show the actual official Linux program in a test desktop without attached physical audio hardware. Linux packages are unchanged in this Windows maintenance release.
 
 ### Actual application screenshots
+
+**Windows mixer — current Version 1 interface**
+
+[![Freddy Windows mixer, actual Version 1 example](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/raw/main/docs/windows/screenshots/01-mixer-controls.png)](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/docs/SCREENSHOT-GALLERY.md#windows--example-configuration)
+
+*Native app capture in an isolated example profile; no live audio, device changes or broadcast.*
 
 **1. Linux mixer — six faders and live control layout**
 
@@ -145,7 +151,7 @@ Substitute the Studio or Complete filename if needed. Open the Complete Installe
 
 [![Watch Freddy on YouTube](https://img.youtube.com/vi/7sa7YWJlYJs/0.jpg)](https://www.youtube.com/watch?v=7sa7YWJlYJs)
 
-[More videos and updates on YouTube](https://www.youtube.com/@FreddySoftware)
+[More videos and updates on YouTube](https://www.youtube.com/@FreddySoftware) · [Follow Freddy Software on Facebook](https://www.facebook.com/profile.php?id=61597886327251) · [TikTok](https://www.tiktok.com/@freddy.software) · [DEV Community](https://dev.to/softwarefreddy)
 
 ## Open-source development
 
