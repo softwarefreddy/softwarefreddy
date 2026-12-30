@@ -6,13 +6,15 @@
 
 **A local-first voice assistant and a smarter streaming workspace, built in British Columbia, Canada.**
 
-[Website](https://freddysoftware.com/) · [Download Freddy](#downloads) · [Setup guides & screenshots](#configuration--setup-guides) · [Android downloads](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-android-preview.3) · [Watch a demo](https://www.youtube.com/watch?v=7sa7YWJlYJs) · [Support the project](https://ko-fi.com/freddyai)
+[Website](https://freddysoftware.com/) · [Download Freddy](#downloads) · [Setup guides & screenshots](#configuration--setup-guides) · [Full screenshot gallery](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/docs/SCREENSHOT-GALLERY.md) · [Android downloads](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-android-preview.3) · [Watch a demo](https://www.youtube.com/watch?v=7sa7YWJlYJs) · [Support the project](https://ko-fi.com/freddyai)
 
 </div>
 
 ![Freddy AI, Stream Studio, Complete and Android product overview](freddy-product-overview.svg)
 
 ## Configuration & Setup Guides
+
+**[Explore the full program-in-action gallery — 14 actual screenshots](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/docs/SCREENSHOT-GALLERY.md)**. Jump directly to mixer, routing, microphones, soundboard, profiles, resources and more.
 
 - **Windows:** [Freddy Stream Studio configuration and setup guide](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/docs/Freddy-Stream-Studio-Windows-Setup-Guide.md). The latest approved Windows release includes Recommended Setups under Settings → Profiles, with exact device scanning, preview and route-only backup.
 - **Linux:** [Freddy Stream Studio illustrated configuration guide (13 screenshots)](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/docs/linux/LINUX-SETUP.md). Learn native PulseAudio/PipeWire setup, routing, microphone, profiles, soundboard and updates. Images show the actual official Linux program in a test desktop without attached physical audio hardware. Linux packages are unchanged in this Windows maintenance release.
