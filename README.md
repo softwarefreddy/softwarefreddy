@@ -44,17 +44,17 @@ I started building Freddy because I wanted more control over the tools I use eve
 [Windows audio routing setup (VB-Audio, Voicemod, NVIDIA Broadcast, OBS and TikTok)](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/Windows-Audio-Setup.md) · [Ion Blue visual preset](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/Freddy-Ion-Blue-Visual-Preset.json) · [Linux mixer screenshot (actual application, UI test environment)](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/Freddy-Stream-Studio-Linux-Compact-Mixer.png)
 
 
-These are the latest **public preview** downloads. Choose your operating system and product below. Private development and hardware-test packages are not listed as stable releases.
+**Version 1 of Freddy Stream Studio and the Complete Installer is available for Windows and Linux.** Freddy AI standalone remains on its existing release. Choose your operating system below. Windows installers are unsigned; native installation-wizard and exact Linux audio-hardware testing remain outstanding.
 
 | Application | Windows | Linux (amd64) |
 | --- | --- | --- |
 | **Freddy AI** | [Windows Installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-AI-Setup.exe) | [Linux DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-AI.deb) |
-| **Freddy Stream Studio** | [Windows Installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.8/Freddy-Stream-Studio-Setup.exe) | [Linux DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.8/Freddy-Stream-Studio.deb) |
-| **Complete Installer** | [Windows Installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.8/Freddy-AI-Stream-Studio-Complete-Installer.exe) | [Linux DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.8/Freddy-Complete-Installer-Linux.deb) |
+| **Freddy Stream Studio** | [Windows Installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/Freddy-Stream-Studio-Setup.exe) | [Linux DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/Freddy-Stream-Studio.deb) |
+| **Complete Installer** | [Windows Installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/Freddy-AI-Stream-Studio-Complete-Installer.exe) | [Linux DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/Freddy-Complete-Installer-Linux.deb) |
 
-**Already installed?** [Windows AI update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-AI-Windows-Update.zip) (manual updater; not a signed Update Centre ZIP) · [Windows Studio update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.8/Freddy-Stream-Studio-Windows-Update.zip) (compatible Update Centre). Linux users can upgrade using the corresponding DEB.
+**Already installed?** [Windows AI update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-AI-Windows-Update.zip) (manual updater; not a signed Update Centre ZIP) · [Windows Studio update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/Freddy-Stream-Studio-Windows-Update.zip) (compatible Update Centre). Linux users can upgrade using the corresponding DEB.
 
-[Freddy Stream Studio release notes (Windows & Linux)](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.8) · [Studio & Complete SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.8/SHA256SUMS.txt) · [Freddy AI SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/SHA256SUMS.txt)
+[Freddy Stream Studio release notes (Windows & Linux)](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0) · [Studio & Complete SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/SHA256SUMS.txt) · [Freddy AI SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/SHA256SUMS.txt)
 
 ## Freddy AI for Android (active testing)
 
@@ -71,7 +71,13 @@ Both are test builds for Android 9 and newer. Connect requires a reachable Fredd
 
 [Android release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-android-preview.3) · [Installation guide and troubleshooting](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-android-preview.3/README-Android-Current.md) · [Android SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-android-preview.3/SHA256SUMS-Current.txt)
 
-## What's new (December 28, 2026)
+## What’s new in Version 1
+
+- Responsive six-fader mixer with visible Sources zones, readable app chips, Unassigned Apps and View all inspector.
+- Automatic drag-and-drop routing on verified Windows build 26300.10251 only; other Windows builds use guided system routing. Linux uses PulseAudio/PipeWire. Off-air and live controls retain separate opt-in and confirmation before new stream exposure.
+- Freddy AI is unchanged. Previous release packages stay available for rollback: [Studio and Complete previous release](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.8).
+
+Earlier improvements:
 
 - New Resource Monitor for Windows and Linux with animated gauges, measured history and optional pause.
 - Multi-select backup deletion with explicit confirmation; restore exactly one backup.
@@ -85,7 +91,7 @@ Earlier additions retained:
 - The Windows apps now show up as Freddy AI and Freddy Stream Studio, without the V1 suffix.
 - The Complete Installer includes the new Freddy AI features. Studio's existing approved mixer and routing are retained.
 
-So far, cloud testing has covered startup, rollback and 192 preview/overlay layouts. I'm still working through native installer, microphone, playback and hardware compatibility tests, so if something isn't working with your setup, I'd love to know. These are preview builds; the development repositories remain private, and the downloads are public.
+So far, cloud testing has covered startup, rollback and 192 preview/overlay layouts. I'm still working through native installer, microphone, playback and hardware compatibility tests, so if something isn't working with your setup, I'd love to know. Studio and Complete are now Version 1 public releases; earlier Freddy AI and Android builds remain as previously labelled. The downloads are public.
 
 ## Getting started
 
@@ -135,6 +141,6 @@ Freddy is free to download. If you enjoy using it and want to help with testing 
 Thanks for checking out Freddy. If it helps your workflow, a star on GitHub or a bit of feedback is always appreciated.
 
 
-## New application routing — testing preview
+## Earlier application routing testing preview
 
-Try the latest automatic drag-and-drop routing separately from the main downloads: [Freddy Stream Studio (Windows and Linux)](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/releases/tag/routing-preview.2) · [Freddy AI + Stream Studio Complete (Windows and Linux)](https://github.com/softwarefreddy/softwarefreddy/releases/tag/routing-preview.2). Windows native automatic routing is verified on build 26300.10251 only; other builds use guided routing. Linux physical audio and complete installers need testing. Live routing requires separate opt-in and confirmation before adding new stream audio.
+Archived routing preview (superseded by Version 1): [Freddy Stream Studio (Windows and Linux)](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/releases/tag/routing-preview.2) · [Freddy AI + Stream Studio Complete (Windows and Linux)](https://github.com/softwarefreddy/softwarefreddy/releases/tag/routing-preview.2). Windows native automatic routing is verified on build 26300.10251 only; other builds use guided routing. Linux physical audio and complete installers need testing. Live routing requires separate opt-in and confirmation before adding new stream audio.
