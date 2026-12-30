@@ -133,3 +133,8 @@ If you try Freddy and find a bug, please [open an issue](https://github.com/soft
 Freddy is free to download. If you enjoy using it and want to help with testing hardware or development, there's a [Ko-fi page](https://ko-fi.com/freddyai). Donations aren't required. Just trying it out and letting me know what you think helps a lot.
 
 Thanks for checking out Freddy. If it helps your workflow, a star on GitHub or a bit of feedback is always appreciated.
+
+
+## New application routing — testing preview
+
+Try the latest automatic drag-and-drop routing separately from the main downloads: [Freddy Stream Studio (Windows and Linux)](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/releases/tag/routing-preview.2) · [Freddy AI + Stream Studio Complete (Windows and Linux)](https://github.com/softwarefreddy/softwarefreddy/releases/tag/routing-preview.2). Windows native automatic routing is verified on build 26300.10251 only; other builds use guided routing. Linux physical audio and complete installers need testing. Live routing requires separate opt-in and confirmation before adding new stream audio.
