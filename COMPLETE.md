@@ -21,16 +21,16 @@ The Complete Installer is for anyone who wants Freddy AI and Freddy Stream Studi
 | [Freddy AI](https://github.com/softwarefreddy/Freddy-AI-Source) | Local AI voice assistant, chat, workspace, and custom co-hosts. Models and voices may need a one-time download. |
 | [Freddy Stream Studio](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source) | Six-channel audio mixer, individual app volume and mute controls, soundboard, MIDI mapping, reactive visuals, and local Resource Monitor. |
 
-Use the apps independently or connect the optional Freddy AI companion to Studio. Both desktop apps keep their own settings. Version 1 includes the latest responsive six-fader mixer, visible app Sources, automatic routing, Resource Monitor and multi-select backup management in Studio. Freddy AI’s existing custom co-hosts are unchanged. Windows native automatic routing is verified only on build 26300.10251; other builds use guided system routing. Windows installer wizards and exact Linux hardware testing remain outstanding. Windows EXEs are unsigned; keep security protections enabled.
+Use the apps independently or connect the optional Freddy AI companion to Studio. Both desktop apps keep their own settings. Version 1 includes the latest responsive six-fader mixer, visible app Sources, automatic routing, Resource Monitor and multi-select backup management in Studio. Freddy AI’s existing custom co-hosts are unchanged. The Audio Interface Update adds verified popup-free private drops, hides inactive source cards without deleting assignments, and retains live-exposure safeguards and owned-route restart. [Setup profile reference pack](https://github.com/softwarefreddy/softwarefreddy/releases/latest/download/Freddy-Stream-Studio-Setup-Profiles.zip) (manual setup guidance; not an importable profile). Windows native automatic routing is verified only on build 26300.10251; other builds use guided system routing. Windows installer wizards and exact Linux hardware testing remain outstanding. Windows EXEs are unsigned; keep security protections enabled.
 
 ## Download
 
 | Operating system | Version 1 download |
 | --- | --- |
-| Windows x64 | [Complete installer EXE](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/Freddy-AI-Stream-Studio-Complete-Installer.exe) |
-| Linux amd64 (Mint, Ubuntu or Debian) | [Complete installer DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/Freddy-Complete-Installer-Linux.deb) |
+| Windows x64 | [Complete installer EXE](https://github.com/softwarefreddy/softwarefreddy/releases/latest/download/Freddy-AI-Stream-Studio-Complete-Installer.exe) |
+| Linux amd64 (Mint, Ubuntu or Debian) | [Complete installer DEB](https://github.com/softwarefreddy/softwarefreddy/releases/latest/download/Freddy-Complete-Installer-Linux.deb) |
 
-[Version 1 release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0) · [Previous release for rollback](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.8) · [SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/SHA256SUMS.txt)
+[Version 1 release notes](https://github.com/softwarefreddy/softwarefreddy/releases/latest) · [Previous Version 1 for rollback](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0) · [SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/latest/download/SHA256SUMS.txt)
 
 Windows downloads are currently unsigned. The code signing review is ongoing and Freddy has not received SignPath Foundation approval. Separate [unsigned signing-review test setups](https://github.com/softwarefreddy/softwarefreddy/releases/tag/windows-signing-review-1) are available for reviewers, but are not replacements for ordinary downloads. Do not disable Windows security protections; audio driver signing is a separate project.
 
