@@ -49,12 +49,12 @@ I started building Freddy because I wanted more control over the tools I use eve
 | Application | Windows | Linux (amd64) |
 | --- | --- | --- |
 | **Freddy AI** | [Windows Installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-AI-Setup.exe) | [Linux DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-AI.deb) |
-| **Freddy Stream Studio** | [Windows Installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/Freddy-Stream-Studio-Setup.exe) | [Linux DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/Freddy-Stream-Studio.deb) |
-| **Complete Installer** | [Windows Installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/Freddy-AI-Stream-Studio-Complete-Installer.exe) | [Linux DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/Freddy-Complete-Installer-Linux.deb) |
+| **Freddy Stream Studio** | [Windows Installer](https://github.com/softwarefreddy/softwarefreddy/releases/latest/download/Freddy-Stream-Studio-Setup.exe) | [Linux DEB](https://github.com/softwarefreddy/softwarefreddy/releases/latest/download/Freddy-Stream-Studio.deb) |
+| **Complete Installer** | [Windows Installer](https://github.com/softwarefreddy/softwarefreddy/releases/latest/download/Freddy-AI-Stream-Studio-Complete-Installer.exe) | [Linux DEB](https://github.com/softwarefreddy/softwarefreddy/releases/latest/download/Freddy-Complete-Installer-Linux.deb) |
 
-**Already installed?** [Windows AI update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-AI-Windows-Update.zip) (manual updater; not a signed Update Centre ZIP) · [Windows Studio update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/Freddy-Stream-Studio-Windows-Update.zip) (compatible Update Centre). Linux users can upgrade using the corresponding DEB.
+**Already installed?** [Windows AI update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-AI-Windows-Update.zip) (manual updater; not a signed Update Centre ZIP) · [Windows Studio update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/latest/download/Freddy-Stream-Studio-Windows-Update.zip) (compatible Update Centre). Linux users can upgrade using the corresponding DEB.
 
-[Freddy Stream Studio release notes (Windows & Linux)](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0) · [Studio & Complete SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0/SHA256SUMS.txt) · [Freddy AI SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/SHA256SUMS.txt)
+[Freddy Stream Studio release notes (Windows & Linux)](https://github.com/softwarefreddy/softwarefreddy/releases/latest) · [Studio & Complete SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/latest/download/SHA256SUMS.txt) · [Freddy AI SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/SHA256SUMS.txt)
 
 ## Freddy AI for Android (active testing)
 
@@ -70,6 +70,13 @@ I’m also working on bringing Freddy to your phone. There are two separate Andr
 Both are test builds for Android 9 and newer. Connect requires a reachable Freddy server with valid, normally trusted HTTPS; never bypass TLS certificate warnings. Home requires an ARM64 phone; I recommend at least 4 GB RAM and 3 GB free storage. Microphone access is optional and must be granted. Home's local vocals are spoken, not singing. Real-phone compatibility and microphone testing are still underway.
 
 [Android release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-android-preview.3) · [Installation guide and troubleshooting](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-android-preview.3/README-Android-Current.md) · [Android SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-android-preview.3/SHA256SUMS-Current.txt)
+
+## Audio Interface Update — Version 1
+
+- Developer verified Windows playback, source meters, and automatic private source drops. Silent or offline app cards hide without losing saved fader assignments; stream exposure safeguards remain.
+- Linux uses state-based source visibility and verified safe off-air moves in the native design; Qt and simulated routing checks passed, but physical Linux audio was not tested.
+- Restart Audio Interface only handles Freddy-owned links. X minimises to the tray; reopening restores the running Windows instance; explicit Quit releases owned resources.
+- [Download setup profile reference pack](https://github.com/softwarefreddy/softwarefreddy/releases/latest/download/Freddy-Stream-Studio-Setup-Profiles.zip) (manual references, not an importable preset). [Prior Version 1 release for rollback](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0).
 
 ## What’s new in Version 1
 
