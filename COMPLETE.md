@@ -27,10 +27,10 @@ Use the apps independently or connect the optional Freddy AI companion to Studio
 
 | Operating system | Current public preview |
 | --- | --- |
-| Windows x64 | [Complete installer EXE](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/Freddy-AI-Stream-Studio-Complete-Installer.exe) |
-| Linux amd64 (Mint, Ubuntu or Debian) | [Complete installer DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/Freddy-AI-Stream-Studio-Complete-Installer.deb) |
+| Windows x64 | [Complete installer EXE](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.8/Freddy-AI-Stream-Studio-Complete-Installer.exe) |
+| Linux amd64 (Mint, Ubuntu or Debian) | [Complete installer DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.8/Freddy-Complete-Installer-Linux.deb) |
 
-[Release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.6) · [SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/SHA256SUMS.txt)
+[Release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.8) · [SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.8/SHA256SUMS.txt)
 
 Windows downloads are currently unsigned. The code signing review is ongoing and Freddy has not received SignPath Foundation approval. Separate [unsigned signing-review test setups](https://github.com/softwarefreddy/softwarefreddy/releases/tag/windows-signing-review-1) are available for reviewers, but are not replacements for ordinary downloads. Do not disable Windows security protections; audio driver signing is a separate project.
 
@@ -42,7 +42,7 @@ Windows downloads are currently unsigned. The code signing review is ongoing and
 4. On supported 64-bit Linux, use your distribution's package manager or run this from the directory containing the downloaded DEB:
 
    ```bash
-   sudo apt install ./Freddy-AI-Stream-Studio-Complete-Installer.deb
+   sudo apt install ./Freddy-Complete-Installer-Linux.deb
    ```
 
    Then open the Complete Installer manager and choose which apps to install. Linux audio uses PipeWire/PulseAudio, not Sonar.
