@@ -6,11 +6,38 @@
 
 **A local-first voice assistant and a smarter streaming workspace, built in British Columbia, Canada.**
 
-[Website](https://freddysoftware.com/) · [Download Freddy](#downloads) · [Android downloads](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-android-preview.3) · [Watch a demo](https://www.youtube.com/watch?v=7sa7YWJlYJs) · [Support the project](https://ko-fi.com/freddyai)
+[Website](https://freddysoftware.com/) · [Download Freddy](#downloads) · [Setup guides & screenshots](#configuration--setup-guides) · [Android downloads](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-android-preview.3) · [Watch a demo](https://www.youtube.com/watch?v=7sa7YWJlYJs) · [Support the project](https://ko-fi.com/freddyai)
 
 </div>
 
 ![Freddy AI, Stream Studio, Complete and Android product overview](freddy-product-overview.svg)
+
+## Configuration & Setup Guides
+
+- **Windows:** [Freddy Stream Studio configuration and setup guide](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/docs/Freddy-Stream-Studio-Windows-Setup-Guide.md). The latest approved Windows release includes Recommended Setups under Settings → Profiles, with exact device scanning, preview and route-only backup.
+- **Linux:** [Freddy Stream Studio illustrated configuration guide (13 screenshots)](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/docs/linux/LINUX-SETUP.md). Learn native PulseAudio/PipeWire setup, routing, microphone, profiles, soundboard and updates. Images show the actual official Linux program in a test desktop without attached physical audio hardware. Linux packages are unchanged in this Windows maintenance release.
+
+### Actual application screenshots
+
+**1. Linux mixer — six faders and live control layout**
+
+![Freddy Linux mixer, actual six-channel interface](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/raw/main/docs/linux/screenshots/linux-mixer-controls.png)
+
+**2. Linux routing — configure Personal and Stream outputs**
+
+![Freddy Linux routing and outputs configuration](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/raw/main/docs/linux/screenshots/linux-routing-and-outputs.png)
+
+**3. Linux resource monitor — measured CPU, memory and graphics resources**
+
+![Freddy Linux resource monitor, actual isolated test machine](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/raw/main/docs/linux/screenshots/linux-resource-monitor.png)
+
+**4. Windows application mixer — assigned apps and session counts**
+
+![Freddy Windows application mixer, actual earlier developer screenshot excerpts](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/raw/main/Freddy-Windows-Actual-Application-Mixer-Excerpts.png)
+
+*Linux screenshots show the official build running in a controlled desktop without attached physical audio hardware. The Windows capture is from an earlier developer-tested build and cropped for privacy; it is not a fresh screenshot of the new Profiles update.*
+
+[Latest official Recommended Setups release](https://github.com/softwarefreddy/softwarefreddy/releases/latest) · [Previous Audio Interface release for rollback](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.1)
 
 ## Choose your Freddy
 
@@ -38,15 +65,6 @@ I started building Freddy because I wanted more control over the tools I use eve
 **[Freddy Stream Studio Remote for Android](https://github.com/softwarefreddy/Freddy-Stream-Studio-Remote)** — Local Wi-Fi mixer control, responsive portrait and landscape layouts, device discovery and verified pairing. This is a separate Android companion, not Freddy AI Home or Connect. The APK is an active test release and requires the matching AURA Control Hub desktop test build; the older public Studio installers are not compatible.
 
 [Android testing APK](https://github.com/softwarefreddy/Freddy-Stream-Studio-Remote/releases/download/remote-testing-1/Freddy-Stream-Studio-Remote-Testing.apk) · [Full setup guide & graphics](https://github.com/softwarefreddy/Freddy-Stream-Studio-Remote#readme) · [Test report](https://github.com/softwarefreddy/Freddy-Stream-Studio-Remote/blob/main/TEST-REPORT.md)
-
-## Configuration & Setup Guides
-
-- **Windows:** [Freddy Stream Studio configuration and setup guide](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/docs/Freddy-Stream-Studio-Windows-Setup-Guide.md). The latest approved Windows release includes Recommended Setups under Settings → Profiles, with exact device scanning, preview and route-only backup.
-- **Linux:** [Freddy Stream Studio illustrated configuration guide (13 screenshots)](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/docs/linux/LINUX-SETUP.md). Learn native PulseAudio/PipeWire setup, routing, microphone, profiles, soundboard and updates. Images show the actual official Linux program in a test desktop without attached physical audio hardware. Linux packages are unchanged in this Windows maintenance release.
-
-![Actual Freddy Stream Studio Linux mixer](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/docs/linux/screenshots/linux-mixer-controls.png?raw=true)
-
-[Latest official Recommended Setups release](https://github.com/softwarefreddy/softwarefreddy/releases/latest) · [Previous Audio Interface release for rollback](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.1)
 
 ## Downloads
 
