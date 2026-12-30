@@ -6,7 +6,7 @@
 
 **A local-first voice assistant and a smarter streaming workspace, built in British Columbia, Canada.**
 
-[Website](https://freddysoftware.com/) · [Download Freddy](#downloads) · [Setup guides & screenshots](#configuration--setup-guides) · [Full screenshot gallery](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/docs/SCREENSHOT-GALLERY.md) · [Android downloads](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-android-preview.3) · [Watch a demo](https://www.youtube.com/watch?v=7sa7YWJlYJs) · [Facebook](https://www.facebook.com/profile.php?id=61597886327251) · [Support the project](https://ko-fi.com/freddyai)
+[Website](https://freddysoftware.com/) · [Download Freddy](#downloads) · [Setup guides & screenshots](#configuration--setup-guides) · [Full screenshot gallery](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/docs/SCREENSHOT-GALLERY.md) · [Android downloads](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-android-preview.3) · [Watch a demo](https://www.youtube.com/watch?v=7sa7YWJlYJs) · [Facebook](https://www.facebook.com/profile.php?id=61597886327251) · [Instagram](https://www.instagram.com/freddysoftware/) · [Support the project](https://ko-fi.com/freddyai)
 
 </div>
 
@@ -151,7 +151,7 @@ Substitute the Studio or Complete filename if needed. Open the Complete Installe
 
 [![Watch Freddy on YouTube](https://img.youtube.com/vi/7sa7YWJlYJs/0.jpg)](https://www.youtube.com/watch?v=7sa7YWJlYJs)
 
-[More videos and updates on YouTube](https://www.youtube.com/@FreddySoftware) · [Follow Freddy Software on Facebook](https://www.facebook.com/profile.php?id=61597886327251) · [TikTok](https://www.tiktok.com/@freddy.software) · [DEV Community](https://dev.to/softwarefreddy)
+[More videos and updates on YouTube](https://www.youtube.com/@FreddySoftware) · [Follow Freddy Software on Facebook](https://www.facebook.com/profile.php?id=61597886327251) · [Instagram](https://www.instagram.com/freddysoftware/) · [TikTok](https://www.tiktok.com/@freddy.software) · [DEV Community](https://dev.to/softwarefreddy)
 
 ## Open-source development
 
