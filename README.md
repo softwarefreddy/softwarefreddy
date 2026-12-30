@@ -41,17 +41,20 @@ I started building Freddy because I wanted more control over the tools I use eve
 
 ## Downloads
 
+[Windows audio routing setup (VB-Audio, Voicemod, NVIDIA Broadcast, OBS and TikTok)](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/Windows-Audio-Setup.md) · [Ion Blue visual preset](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/Freddy-Ion-Blue-Visual-Preset.json) · [Linux mixer screenshot (actual application, UI test environment)](https://github.com/softwarefreddy/Freddy-Stream-Studio-Source/blob/main/Freddy-Stream-Studio-Linux-Compact-Mixer.png)
+
+
 These are the latest **public preview** downloads. Choose your operating system and product below. Private development and hardware-test packages are not listed as stable releases.
 
 | Application | Windows | Linux (amd64) |
 | --- | --- | --- |
 | **Freddy AI** | [Windows Installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-AI-Setup.exe) | [Linux DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-AI.deb) |
-| **Freddy Stream Studio** | [Windows Installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/Freddy-Stream-Studio-Setup.exe) | [Linux DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/Freddy-Stream-Studio.deb) |
-| **Complete Installer** | [Windows Installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/Freddy-AI-Stream-Studio-Complete-Installer.exe) | [Linux DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/Freddy-AI-Stream-Studio-Complete-Installer.deb) |
+| **Freddy Stream Studio** | [Windows Installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/Freddy-Stream-Studio-Setup.exe) | [Linux DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.7/Freddy-Stream-Studio.deb) |
+| **Complete Installer** | [Windows Installer](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/Freddy-AI-Stream-Studio-Complete-Installer.exe) | [Linux DEB](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.7/Freddy-Complete-Installer-Linux.deb) |
 
 **Already installed?** [Windows AI update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/Freddy-AI-Windows-Update.zip) (manual updater; not a signed Update Centre ZIP) · [Windows Studio update ZIP](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/Freddy-Stream-Studio-Windows-Update.zip) (compatible Update Centre). Linux users can upgrade using the corresponding DEB.
 
-[Resource Monitor release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.6) · [Studio & Complete SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/SHA256SUMS.txt) · [Freddy AI SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/SHA256SUMS.txt)
+[Resource Monitor release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.6) · [Windows Studio & Complete SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.6/SHA256SUMS.txt) · [Linux mixer release notes](https://github.com/softwarefreddy/softwarefreddy/releases/tag/v1.0.0-preview.7) · [Linux Studio & Complete SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.7/SHA256SUMS.txt) · [Freddy AI SHA-256 checksums](https://github.com/softwarefreddy/softwarefreddy/releases/download/v1.0.0-preview.5/SHA256SUMS.txt)
 
 ## Freddy AI for Android (active testing)
 
